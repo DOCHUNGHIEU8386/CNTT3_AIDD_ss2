@@ -7,6 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | 88bcfae | Hỏi trước (Manual) | src/filters.js | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm `filterByStatus` ở `src/filters.js`; 3 test phần A và 4 test cũ qua; thử `' Done '` ra `['T3']`, bỏ trống trả mảng mới 6 việc, `done: 'false'` và `done: 1` tính là chưa xong. |
 | 2 | B | 8c2572f | Hỏi trước (Manual) | src/report.js | tests 14, pass 9, fail 5 | Giữ | Diff chỉ thêm thân hàm `countOverdueByAssignee` ở `src/report.js`; 2 test phần B, 3 test phần A và 4 test cũ qua; thử `2026-12-07 09:00` ra `{ Nam: 2, 'Chưa giao': 1 }`, `now` không hợp lệ ném lỗi `Thời điểm không hợp lệ`. |
 | 3 | C | 87595e6 | Hỏi trước (Manual) | src/tasks.js | tests 14, pass 12, fail 2 | Giữ | Diff chỉ thêm thân hàm `renameTask` ở `src/tasks.js`; 3 test phần C cùng phần A, B và test cũ qua; thử tiêu đề toàn khoảng trắng, 61 ký tự và mã `T9` đều ném đúng lỗi, danh sách gốc không đổi. |
+| - | D | 3bd2c20 | Không dùng agent | src/tabs.js | tests 14, pass 14, fail 0 | Giữ | Tự viết `renderTabs` ở `src/tabs.js`; cả 14/14 test đều qua; thử `renderTabs(tasks, 'ACTIVE')` ra `Tất cả (6) · [Đang làm (5)] · Đã xong (1)`. |
 
 ## Yêu cầu đã gửi
 
